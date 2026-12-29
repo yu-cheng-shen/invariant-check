@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invariant-check"
+version = "1.0.1"
+description = "Monitoring positivity and conservation invariants in adaptive ODE integration"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy",
+    "scipy",
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["invariant_check"]
